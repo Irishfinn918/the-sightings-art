@@ -1,0 +1,2 @@
+# Art direction
+Classified Encounters: original cinematic paranormal realism, atmospheric lighting, distinctive silhouettes, portrait 2:3 illustrations, full bleed, no text, borders, stats, logos or watermarks. Maintain subject continuity for animations. Use only approved references and original compositions. No confidential unreleased designs in this public repository.
