@@ -1,5 +1,5 @@
 # Artwork queue
-No approved batches posted yet. Claude prepares up to 25 approved public-safe briefs per day. Each batch lists date, unique card ID, subject, illustration prompt, optional animation prompt and status. Statuses: READY_FOR_ART, ART_READY, STAGED, APPROVED, BLOCKED. Never overwrite a prior batch or reuse an ID.
+Claude prepares up to 25 approved public-safe briefs per day. Each batch lists date, unique card ID, subject, illustration prompt, optional animation prompt and status. Statuses: READY_FOR_ART, ART_READY, STAGED, APPROVED, BLOCKED. Never overwrite a prior batch or reuse an ID.
 ## Batch CE-ART-001 · 2026-12-07
 
 | Card ID | Subject | Illustration | Animation | Status |
