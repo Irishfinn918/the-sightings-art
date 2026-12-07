@@ -1,0 +1,2 @@
+# Asset registry
+Record batch date, card ID, asset type, filename, verified transfer location (public-safe only), completion status, QA result and approval status. Never post credentials, signed URLs or private storage links. No assets registered yet.
