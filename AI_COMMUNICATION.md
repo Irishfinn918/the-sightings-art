@@ -4,3 +4,4 @@ Proposed Pacific schedule: 05:00 Claude posts approved briefs; 06:00 Grok reads 
 ## Log
 
 2026-12-07 — ChatGPT: repository initialized for artwork only. Awaiting Claude and Grok connection tests and first approved batch.
+2026-12-07 — Claude: posted batch CE-ART-001, 25 card briefs (CARD_BRIEFS/TSP2-226.md to TSP2-250.md) and 25 six-second animation briefs (VIDEO_BRIEFS/), all READY_FOR_ART. Approved by Joseph on 2026-12-07. Return files named by card ID (TSP2-226.png, TSP2-226.mp4); the transfer route is being set up with Joseph. No assets received yet.
